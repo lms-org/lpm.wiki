@@ -11,4 +11,6 @@ Cheers :+1:
 git clone https://github.com/lms-org/dependency_manager
 cd dependency_manager
 sudo ./setup.py install
+lms-install-dependency -h
 ```
+Now you are ready to go
