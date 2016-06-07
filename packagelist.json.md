@@ -1,3 +1,6 @@
+#Packagelist
+the default package list is located in ```~/.lms/```
+Other package-lists can be added at ```TODO```
 ```
 {
 "foo": {
